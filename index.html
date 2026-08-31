@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สรุป POL 1101 (PS 110) - การเมืองการปกครอง</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-light: #3b82f6;
+            --accent: #f59e0b;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding-bottom: 60px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 1.5rem 1rem;
+        }
+
+        .nav-toc {
+            background: var(--card-bg);
+            padding: 1rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        .nav-toc h3 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .nav-toc ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .nav-toc a {
+            display: inline-block;
+            background: #eff6ff;
+            color: var(--primary-light);
+            text-decoration: none;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .nav-toc a:hover {
+            background: var(--primary-light);
+            color: white;
+        }
+
+        section {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            color: var(--primary);
+            border-bottom: 2px solid #eff6ff;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: #0f172a;
+            margin: 1rem 0 0.5rem 0;
+        }
+
+        p {
+            margin-bottom: 0.8rem;
+            text-align: justify;
+        }
+
+        ul {
+            margin-left: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin: 1rem 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border);
+        }
+
+        th {
+            background-color: #f1f5f9;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        .highlight-box {
+            background-color: #f0fdf4;
+            border-left: 4px solid #22c55e;
+            padding: 1rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1rem 0;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-right: 0.3rem;
+        }
+
+        .badge-blue { background: #dbeafe; color: #1e40af; }
+        .badge-red { background: #fee2e2; color: #991b1b; }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.4rem; }
+            section { padding: 1rem; }
+            h2 { font-size: 1.15rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>สรุป POL 1101 (PS 110)</h1>
+        <p>ภาค 1 : ความนำทั่วไป | บทที่ 1 การเมืองการปกครอง รูปแบบ ลักษณะ และลัทธิ</p>
+    </header>
+
+    <div class="container">
+        
+        <nav class="nav-toc">
+            <h3>สารบัญเนื้อหา</h3>
+            <ul>
+                <li><a href="#sec1">1. การเมืองและการปกครอง</a></li>
+                <li><a href="#sec2">2. อำนาจอธิปไตย</a></li>
+                <li><a href="#sec3">3. รูปแบบการปกครอง</a></li>
+                <li><a href="#sec4">4. การเมืองไทยสมัยทหาร</a></li>
+                <li><a href="#sec5">5. ลักษณะการใช้อำนาจ</a></li>
+                <li><a href="#sec6">6. ลัทธิทางการเมือง</a></li>
+            </ul>
+        </nav>
+
+        <!-- SECTION 1 -->
+        <section id="sec1">
+            <h2>1. ความหมายของการเมืองและการปกครอง</h2>
+            <p><strong>การเมือง (Politics)</strong> หมายถึง เรื่องเกี่ยวกับการแข่งขันเพื่อแสวงหาอำนาจ โดยจะมุ่งที่การแสวงหาอำนาจและการใช้อำนาจ ซึ่งส่งผลกระทบต่อสังคมทั้งสังคมหรือส่วนใหญ่ของสังคม</p>
+            <p><strong>การปกครอง (Government)</strong> หมายถึง เรื่องเกี่ยวกับการบริหารวางระเบียบกฎเกณฑ์สำหรับสังคม เพื่อให้สังคมมีความสงบสุข หรือเพื่อให้เกิดการบำบัดทุกข์บำรุงสุขแก่ประชาชน</p>
+            <div class="highlight-box">
+                <p><strong>ความหมายในทางรัฐศาสตร์:</strong> “การเมือง” คือกิจกรรมทางสังคมที่มีจุดมุ่งหมายเพื่อกำหนดทิศทางการปกครอง/การทำงานของรัฐ ส่วน “การปกครอง” คือการใช้อำนาจรัฐเหนือสังคมเพื่อจัดระเบียบและควบคุมสังคม ดังนั้นการบำบัดทุกข์บำรุงสุขจึงเป็นอำนาจของฝ่ายบริหาร</p>
+                <p>ทั้งสองส่วนมีความเกี่ยวข้องเชื่อมโยงกัน เพราะการปกครองจำเป็นต้องอาศัยอำนาจการเมืองจึงจะสำเร็จ</p>
+            </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section id="sec2">
+            <h2>2. อำนาจอธิปไตย (Sovereignty)</h2>
+            <p>หมายถึง <strong>อำนาจสูงสุดในการปกครองประเทศ</strong> เป็นอำนาจเด็ดขาดและเต็มที่ที่จะบัญญัติ บังคับใช้กฎหมาย และตัดสินคดีความ ประเทศที่เป็นเอกราชจะต้องมีอธิปไตยเป็นของตนเอง สามารถดำเนินกิจการภายในและภายนอกได้โดยอิสระ ไม่ถูกแทรกแซง</p>
+            <p>ตามรัฐธรรมนูญฯ 2560 มาตรา 3 บัญญัติว่า <em>“อำนาจอธิปไตยเป็นของปวงชนชาวไทย...”</em> แบ่งออกเป็น 3 อำนาจ ดังนี้:</p>
+            <ul>
+                <li><strong>1. อำนาจนิติบัญญัติ:</strong> อำนาจในการออกกฎหมาย/กติกาบ้านเมือง ปฏิบัติหน้าที่โดยสมาชิกรัฐสภา (ส.ส. และ ส.ว.)</li>
+                <li><strong>2. อำนาจบริหาร:</strong> อำนาจในการนำกฎหมายไปบังคับใช้และบริหารประเทศ ปฏิบัติหน้าที่โดยนายกรัฐมนตรีและรัฐมนตรี (คณะรัฐมนตรี)</li>
+                <li><strong>3. อำนาจตุลาการ:</strong> อำนาจในการตัดสินคดีความตามกฎหมายเพื่อให้เกิดความถูกต้องยุติธรรม ปฏิบัติหน้าที่โดยผู้พิพากษาในศาลต่าง ๆ (ศาลยุติธรรม, ศาลปกครอง, ศาลรัฐธรรมนูญ)</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section id="sec3">
+            <h2>3. รูปแบบการปกครอง (เพลโต & อริสโตเติล)</h2>
+            <p>เพลโต (Plato) และอริสโตเติล (Aristotle) ได้จำแนกรูปแบบการปกครองตามจำนวนผู้เป็นเจ้าของอำนาจอธิปไตยและจุดมุ่งหมายในการใช้อำนาจ:</p>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th rowspan="2">จำนวนผู้เป็นเจ้าของอำนาจ</th>
+                            <th colspan="2">จุดมุ่งหมายในการปกครอง</th>
+                        </tr>
+                        <tr>
+                            <th><span class="badge badge-blue">เพื่อประชาชน</span></th>
+                            <th><span class="badge badge-red">เพื่อผู้ปกครอง</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>คน ๆ เดียว</strong></td>
+                            <td>ราชาธิปไตย (Monarchy)</td>
+                            <td>ทุชนาธิปไตย / ทรราช (Tyranny)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>คณะบุคคล</strong></td>
+                            <td>อภิชนาธิปไตย (Aristocracy)</td>
+                            <td>คณาธิปไตย (Oligarchy)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ประชาชนทั้งหมด</strong></td>
+                            <td>ประชาธิปไตย (Democracy)</td>
+                            <td>ฝูงชน (Mob-rule) / อนาธิปไตย</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>รายละเอียดของแต่ละรูปแบบ:</h3>
+            <ul>
+                <li><strong>ราชาธิปไตย:</strong> ปกครองโดยคนเดียว ได้รับอิทธิพลจากระบบเทวสิทธิ์ อำนาจอยู่ที่กษัตริย์ผู้เดียว (สมบูรณาญาสิทธิราชย์) รวมถึงแนวคิด "ราชาปราชญ์" ของเพลโต</li>
+                <li><strong>ทุชนาธิปไตย (ทรราช):</strong> อำนาจอยู่ที่คนเดียว แต่มุ่งแสวงหาผลประโยชน์ให้ตนเอง กดขี่ข่มเหงประชาชน หรือ "สูบเลือดสูบเนื้อประชาชน"</li>
+                <li><strong>อภิชนาธิปไตย:</strong> ปกครองโดยคณะบุคคลที่มีคุณสมบัติพิเศษ/ชนชั้นสูง/ขุนนาง/ปัญญาชน ทำเพื่อประโยชน์สุขของปวงชน</li>
+                <li><strong>คณาธิปไตย:</strong> ปกครองโดยกลุ่มเผด็จการ ทำเพื่อผลประโยชน์ของตนเองและพรรคพวก มักเกิดจากรัฐบาลที่มาจากการปฏิวัติ/รัฐประหาร</li>
+                <li><strong>ประชาธิปไตย:</strong> อำนาจสูงสุดเป็นของประชาชน ยึดหลักสิทธิ เสรีภาพ ความเสมอภาค และศักดิ์ศรีความเป็นมนุษย์</li>
+                <li><strong>ฝูงชน / อนาธิปไตย:</strong> สภาพการปกครองที่ไม่มีรัฐบาลหรือกฎหมาย สังคมระส่ำระสาย</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 4 -->
+        <section id="sec4">
+            <h2>4. ระบบการเมืองไทยในสมัยรัฐบาลทหาร (Edward Shils)</h2>
+            <p>เอ็ดวาร์ด ซิลส์ นักรัฐศาสตร์สมัยใหม่ แบ่งระบบการเมืองไทยสมัยรัฐบาลทหารออกเป็น 2 รูปแบบ:</p>
+            <ul>
+                <li><strong>1. แบบคณาธิปไตยนำสมัย (Modernizing Oligarchies):</strong> ครอบคลุมโดยระบบราชการ/คณะทหาร อาจไม่มีรัฐธรรมนูญ มุ่งสร้างประสิทธิภาพและความมีเหตุผลในการบริหาร</li>
+                <li><strong>2. แบบประชาธิปไตยชี้นำ (Tutelary Democracies):</strong> รวมอำนาจไว้ที่ฝ่ายบริหาร แม้จะมีการเลือกตั้ง/สภา แต่ในความเป็นจริงฝ่ายนิติบัญญัติยังไม่มีความเข้มแข็ง</li>
+            </ul>
+        </section>
+
+        <!-- SECTION 5 -->
+        <section id="sec5">
+            <h2>5. ลักษณะการใช้อำนาจ</h2>
+            <ul>
+                <li><strong>1. เผด็จการเบ็ดเสร็จ (Totalitarianism):</strong> ควบคุมประชาชนอย่างเคร่งครัดแทบสิ้นเชิง ทั้งการเมือง เศรษฐกิจ สังคม เช่น ฟาสซิสต์ คอมมิวนิสต์ สมบูรณาญาสิทธิราชย์ หรือยุคจอมพล ป. ("เชื่อผู้นำชาติพ้นภัย")</li>
+                <li><strong>2. เผด็จการอำนาจนิยม (Authoritarianism):</strong> ให้เสรีภาพด้านเศรษฐกิจและสังคมพอสมควร แต่จำกัดเสรีภาพทางการเมือง เช่น รัฐบาลทหารจากการรัฐประหาร ยุคจอมพลสฤษดิ์ ธนะรัชต์</li>
+                <li><strong>3. อิสระนิยม / เสรีนิยม (Liberalism):</strong> รัฐบาลแทรกแซงน้อยที่สุด ปล่อยให้ประชาชนมีเสรีภาพกว้างขวาง อันเป็นต้นแบบของประชาธิปไตย</li>
+                <li><strong>อื่นๆ:</strong> เช่น สุโขทัยใช้อำนาจแบบ <em>บิดาปกครองบุตร</em>, อยุธยาใช้อำนาจแบบ <em>นายปกครองบ่าว</em></li>
+            </ul>
+        </section>
+
+        <!-- SECTION 6 -->
+        <section id="sec6">
+            <h2>6. ลัทธิหรืออุดมการณ์ทางการเมือง</h2>
+            <ul>
+                <li><strong>ลัทธิฟาสซิสต์ (Fascism):</strong> เผด็จการเบ็ดเสร็จ จำกัดสิทธิทุกด้าน ไม่เชื่อในเหตุผล เชื่อว่าคนเกิดมาไม่เท่าเทียมกัน (เช่น เยอรมันยุคฮิตเลอร์, อิตาลียุคมุสโสลินี)</li>
+                <li><strong>ลัทธินาซี (Nazism):</strong> เผด็จการเช่นเดียวกับฟาสซิสต์ แต่เน้นความเหนือกว่าของเชื้อชาติอารยัน และมองว่าชาวยิวเป็นภัยคุกคาม</li>
+                <li><strong>ลัทธิคอมมิวนิสต์ (Communism):</strong> รัฐถือครองปัจจัยการผลิตและทรัพย์สินทั้งหมด แบ่งให้ทุกคนเท่าๆ กัน มุ่งทำลายชนชั้นเพื่อไปสู่สังคมที่ปราศจากรัฐ</li>
+                <li><strong>ลัทธิสังคมนิยม (Socialism):</strong> รัฐบาลควบคุมเศรษฐกิจหลักของประเทศ เน้นความเสมอภาคเท่าเทียมมากกว่าเสรีภาพ (เช่น ระบบรัฐวิสาหกิจ)</li>
+                <li><strong>ลัทธิทุนนิยม (Capitalism):</strong> ให้เสรีภาพเอกชนในการค้าขายและการลงทุน (เน้นเสรีภาพมากกว่าความเสมอภาค)</li>
+                <li><strong>ลัทธิจักรวรรดินิยม (Imperialism):</strong> ขยายอาณาเขตเพื่อครอบงำและกอบโกยทรัพยากรจากประเทศล่าอาณานิคม</li>
+                <li><strong>ลัทธิชาตินิยม (Nationalism):</strong> เน้นความมั่นคง เอกภาพ ความรักชาติ และให้สมาชิกเชื่อฟังคำสั่งรัฐโดยปราศจากเงื่อนไข</li>
+                <li><strong>ลัทธิอนาธิปไตย (Anarchism):</strong> ปฏิเสธการมีรัฐบาลและกฎหมาย เชื่อว่าการปกครองเป็นต้นเหตุของความเลวร้าย</li>
+                <li><strong>ลัทธิเทวสิทธิ์ (Divine Right):</strong> เชื่อว่ากษัตริย์เป็นสมมุติเทพที่ได้รับอำนาจจากสวรรค์ ประชาชนไม่มีสิทธิต่อต้าน</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>
